@@ -29,7 +29,7 @@ Job boards ──▶ fetch (Apify + free career pages) ──▶ AI filter (Groq
   - LinkedIn, Naukri, Indeed, Internshala and Wellfound go through Apify actors.
   - About 35 company career pages (Greenhouse / Lever / Ashby) are fetched for free.
   - Only jobs posted since the last fetch are requested, so nothing is paid for twice.
-- **Location filter**: pick cities (e.g. `Pune, Mumbai, Bengaluru, Hyderabad, Remote`). They are
+- **Location filter**: pick cities (e.g. `Pune, Mumbai, Pune, Hyderabad, Remote`). They are
   sent into each board's search, so jobs elsewhere are never fetched or charged.
 - **AI relevance filter**: free title rules run first, then an LLM pass.
   - The LLM extracts facts: employment type, minimum years, seniority, role type, and whether
@@ -201,6 +201,6 @@ JobPilot runs only on your computer. [FresherPilot](https://github.com/Rugvedrc/
 
 ## Author
 
-Built by **[Rugved Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+Built by **[Rugved Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Pune, India.
 
 [Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
