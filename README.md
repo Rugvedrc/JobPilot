@@ -1,4 +1,9 @@
-# FresherPilot
+# JobPilot: Local-First AI Job Search and Autofill (early FresherPilot)
+
+<!-- overview -->
+> **This is the earlier, local-only version.** Active development is in **[fresherpilot](https://github.com/Rugvedrc/fresherpilot)**, which adds 24/7 cloud monitoring and Telegram alerts.
+
+<!-- /overview -->
 
 **An AI job-search copilot for Indian fresher developers.** It pulls fresh openings from LinkedIn,
 Naukri, Indeed, Internshala, Wellfound and company career pages, uses an LLM to keep only the
@@ -61,8 +66,8 @@ Job boards ──▶ fetch (Apify + free career pages) ──▶ AI filter (Groq
 ### 1. Install
 
 ```bash
-git clone https://github.com/<your-username>/FresherPilot.git
-cd FresherPilot
+git clone https://github.com/Rugvedrc/JobPilot.git
+cd JobPilot
 python -m venv .venv
 .venv\Scripts\activate          # Windows  (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
@@ -187,3 +192,15 @@ WhatsApp may restrict accounts that message many strangers, so keep outreach vol
 ## License
 
 [MIT](LICENSE)
+
+## FAQ
+
+### What is the difference between JobPilot and FresherPilot?
+
+JobPilot runs only on your computer. [FresherPilot](https://github.com/Rugvedrc/fresherpilot) is its successor and can run around the clock on Cloudflare Workers and GitHub Actions.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
